@@ -172,8 +172,16 @@ I
 I
 I
 I
+I        [Text Loaded]
+I        ↳ ["I have done Things i Regret, and I am Sorry for thoose i Hurt"]
+I          ↳ [Text End]
 I
 I
+I
+I
+I        [Text Loaded]
+I        ↳ ["I will Ignore the Past and Look into the Future, The Past only Causes Pain that I Carry to the Future With me "]
+I          ↳ [Text End]
 I
 I
 I
