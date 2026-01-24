@@ -50,7 +50,7 @@ I [Likes: Playing with Friends, Flying, Minigames]
 I
 I [I got Forced to do this Github Page]
 I
-I [Discord: {wolfy_ly23}]
+I [Discord: Corrupted ]
 IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
 I                                                             I
 I                     MISSING PERSON                          I
@@ -61,17 +61,6 @@ I   ↳ [Apotext]
 I      ↳ [Missing 4,6 Years]
 I         ↳ [No Further Information]
 I
-I       [Eva]
-I      ↳ [Missing 3,1 Years]
-I         ↳ [Returned]
-I
-I      [lizthecat12456]
-I       ↳ [Missing 2,8 Years]
-I          ↳ [No Further Information]
-I
-I      [NAME: CLASSEFIED]
-I       ↳ [Status: Returned ]
-I          ↳ [Information: Person has Returned, Reasons are Unknown yet ] 
 I
 IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
 I                                                                                I
@@ -80,12 +69,6 @@ I                                                                               
 IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
 I       [Text Loaded]
 I        ↳ ["The Digital World is Important, But Real life will always be the life you should take care the most of."]
-I          ↳ [Text End]
-I    
-I
-I
-I        [Text Loaded]
-I        ↳ ["I Always wondered if im the only one who feels it?"]
 I          ↳ [Text End]
 I
 I
@@ -124,19 +107,6 @@ I
 I
 I       [Text Loaded]
 I        ↳ ["Suicide is a Permanent Solution for Temporary Solutions."]
-I          ↳ [Text End]
-I
-I
-I       [Text Loaded]
-I        ↳ ["And Suddenly.. Everyone had a X On their Face."]
-I          ↳ [Text End]
-I
-I       [Text Loaded]
-I        ↳ ["My Love, Out of Service"]
-I          ↳ [Text End]
-I
-I       [Text Loaded]
-I        ↳ ["Does Restarting Life Really helps.. But maybe i should start it completly new.. Cut off Family, Friends, My Job, Just Everything.. New Phone number, New Name, Everything that reminds me of my Past... Gone.."]
 I          ↳ [Text End]
 I
 I
