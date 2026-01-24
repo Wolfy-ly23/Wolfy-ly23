@@ -46,7 +46,7 @@ I [Last Seen: UNKNOWN]
 I
 I [Games: VR,PC,Switch]
 I 
-I [Likes: Playing with Friends, Flying, Minigames]
+I [Likes: Playing with Friends, Flying, Minigames, Niko my Beloved Pancake Lover]
 I
 I [I got Forced to do this Github Page]
 I
@@ -128,6 +128,10 @@ I        ↳ ["No Matter What happens, I lost my Hope in Humanity,I will Gladly 
 I          ↳ [Text End]
 I
 I
+I       [Text Loaded]
+I        ↳ [" If you are Seeing this Page, this exact text, then do me a favour and Leave, Tbh Why did you come so far down anyways, its like your addicted to reading my totally public Diary accessable to everyone!, Get it? No matter what you read you cannot 
+I          [ Trust it. Text is easy to fake!!! :D, all it needs is a few ! and a emoji to make someone believe their all happy or sad. So i hope you get it now why this page exist and why i wanted you to go here, grow up from your past " ]
+I            ↳ [Text End]
 I
 I    [ Error ]
 I     ↳ [ An message Just Got Recived " #8085 " ]
