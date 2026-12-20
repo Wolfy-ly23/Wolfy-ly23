@@ -62,6 +62,11 @@ I      ↳ [Missing 4,6 Years]
 I         ↳ [No Further Information]
 I
 I
+I [Confirmed Missing Persons]
+I   ↳ [Zey]
+I      ↳ [Still here]
+I         ↳ [Self Decision]
+I
 IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
 I                                                                                I
 I                              [The Core]                                        I
